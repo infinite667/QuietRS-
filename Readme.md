@@ -1,4 +1,4 @@
-# ⚡ NotepadPP-ACE
+# ⚡ ++qRS
 
 <div align="center">
 
@@ -311,7 +311,7 @@ Users are responsible for ensuring that their activities comply with applicable 
 
 <div align="center">
 
-**NotepadPP-ACE — Security Research Project**
+**++qRS — Security Research Project**
 
 **Murat Mehmeti | infinite667**
 
