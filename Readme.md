@@ -1,4 +1,4 @@
-# ⚡ QuietRS++
+# ⚡ QuietRS-
 
 <div align="center">
 
@@ -38,7 +38,7 @@
 
 ## 🚀 Overview
 
-**QuietRS++** is a security research project investigating an arbitrary code execution weakness within Notepad++ on Microsoft Windows.
+**QuietRS-** is a security research project investigating an arbitrary code execution weakness within Notepad++ on Microsoft Windows.
 
 The vulnerability is associated with insecure handling of application configuration data, allowing legitimate application functionality to become an unintended execution mechanism under compromised configuration conditions.
 
@@ -311,7 +311,7 @@ Users are responsible for ensuring that their activities comply with applicable 
 
 <div align="center">
 
-**QuietRS++ — Security Research Project**
+**QuietRS- — Security Research Project**
 
 **Murat Mehmeti | infinite667**
 
