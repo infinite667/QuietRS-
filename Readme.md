@@ -289,28 +289,7 @@ Users are responsible for ensuring that their activities comply with applicable 
 
 ### Murat Mehmeti
 
-**Cybersecurity Research | Penetration Testing | IT Security**
-
-</div>
-
-This project documents independent vulnerability validation, security impact assessment and defensive security research conducted by Murat Mehmeti.
-
-### Research Interests
-
-- Vulnerability Research
-- Penetration Testing
-- Application Security
-- Endpoint Security
-- Windows Security
-- Threat Analysis
-- Security Engineering
-- Defensive Security
-
----
-
-**QuietRS- — Security Research Project**
-
-<div align="center">
+**Cybersecurity Research | Penetration Testing | IT & Security**
 
 [![GitHub](https://img.shields.io/badge/GITHUB-INFINITE667-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/infinite667)
 
