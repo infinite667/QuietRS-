@@ -1,44 +1,56 @@
-# ⚡ QuietRS-
-
-> Research documentation on a reported Notepad++ configuration-handling issue and the project's current validation status.
+# QuietRS-
 
 <div align="center">
 
-[![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey.svg)](https://www.microsoft.com/windows)
-![Notepad++](https://img.shields.io/badge/Notepad%2B%2B-8.9.6%20and%20below-green.svg)
-![Type](https://img.shields.io/badge/Type-Arbitrary%20Code%20Execution-red.svg)
-![Research](https://img.shields.io/badge/Research-Security-purple.svg)
-![Language](https://img.shields.io/badge/Language-Python-yellow.svg)
+![Language: Python](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square) ![Target: Windows](https://img.shields.io/badge/Target-Windows-0078D6?style=flat-square) ![Project: Vulnerability Research](https://img.shields.io/badge/Project-Vulnerability%20Research-5B6CFF?style=flat-square)
 
-*Independent security research into arbitrary code execution through insecure application configuration handling in Notepad++.*
+*Research documentation on a reported Notepad++ configuration-handling issue and the project's current validation status.*
 
-**Developed and researched by Murat Mehmeti — infinite667**
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
 
 </div>
 
 ---
 
-## 📖 Table of Contents
+## Table of Contents
 
-- [Overview](#-overview)
-- [Vulnerability Details](#-vulnerability-details)
-- [How It Works](#-how-it-works)
-- [Affected Versions](#-affected-versions)
-- [Prerequisites](#-prerequisites)
-- [Proof of Concept](#-proof-of-concept)
-- [Security Impact](#-security-impact)
-- [Attack Surface](#-attack-surface)
-- [Limitations](#-limitations)
-- [Detection and Monitoring](#-detection-and-monitoring)
-- [Mitigation](#-mitigation)
-- [Researcher](#-researcher)
-- [Responsible Disclosure](#-responsible-disclosure)
-- [Disclaimer](#-disclaimer)
+- [Overview](#overview)
+- [Vulnerability Details](#vulnerability-details)
+- [How It Works](#how-it-works)
+- [Affected Versions](#affected-versions)
+- [Prerequisites](#prerequisites)
+- [Proof of Concept](#proof-of-concept)
+  - [Research Scope](#research-scope)
+  - [Extended Impact Research](#extended-impact-research)
+- [Security Impact](#security-impact)
+  - [CIA Triad](#cia-triad)
+- [Attack Surface](#attack-surface)
+- [Limitations](#limitations)
+- [Detection and Monitoring](#detection-and-monitoring)
+  - [Potential Indicators](#potential-indicators)
+  - [Recommended Monitoring Sources](#recommended-monitoring-sources)
+- [Mitigation](#mitigation)
+  - [Official Resources](#official-resources)
+- [Researcher](#researcher)
+  - [Murat Mehmeti](#murat-mehmeti)
+  - [Research Interests](#research-interests)
+- [Responsible Disclosure](#responsible-disclosure)
+- [Disclaimer](#disclaimer)
+- [Maintainer](#maintainer)
 
 ---
 
-## 🚀 Overview
+> Research documentation on a reported Notepad++ configuration-handling issue and the project's current validation status.
+
+
+
+
+**Developed and researched by Murat Mehmeti — infinite667**
+
+</div>
+
+
+## Overview
 
 **QuietRS-** is a security research project investigating an arbitrary code execution weakness within Notepad++ on Microsoft Windows.
 
@@ -52,7 +64,7 @@ This project also explores the broader security implications of such behavior, i
 
 ---
 
-## 🔍 Vulnerability Details
+## Vulnerability Details
 
 | Property | Description |
 |---|---|
@@ -74,7 +86,7 @@ The vulnerability demonstrates how insufficient validation of application config
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 The vulnerability involves a trust-boundary weakness between application configuration preferences and operating system process execution.
 
@@ -92,7 +104,7 @@ This behavior illustrates the importance of validating configuration values befo
 
 ---
 
-## 📦 Affected Versions
+## Affected Versions
 
 | Product | Version | Status |
 |---|---|---|
@@ -106,7 +118,7 @@ Users should install the latest supported version available through the official
 
 ---
 
-## 📋 Prerequisites
+## Prerequisites
 
 The research environment consists of:
 
@@ -121,7 +133,7 @@ Testing should preferably be conducted inside a disposable virtual machine.
 
 ---
 
-## 🧪 Proof of Concept
+## Proof of Concept
 
 The Python-based validation script evaluates whether compromised application configuration data can result in unintended command execution.
 
@@ -147,7 +159,7 @@ The supplied validation script demonstrates a local file operation rather than a
 
 ---
 
-## 💥 Security Impact
+## Security Impact
 
 Successful exploitation could potentially result in:
 
@@ -172,7 +184,7 @@ The actual impact depends on the permissions of the affected user, endpoint prot
 
 ---
 
-## 🎯 Attack Surface
+## Attack Surface
 
 This research highlights the security risks associated with:
 
@@ -187,7 +199,7 @@ Applications that interact directly with operating system processes must treat e
 
 ---
 
-## 🚧 Limitations
+## Limitations
 
 The vulnerability should not be confused with a directly accessible remote code execution service.
 
@@ -204,7 +216,7 @@ These limitations are important when evaluating the practical severity of the vu
 
 ---
 
-## 🛡️ Detection and Monitoring
+## Detection and Monitoring
 
 Security teams should monitor for abnormal behavior associated with Notepad++ and its application configuration.
 
@@ -232,7 +244,7 @@ Potential indicators should be correlated with legitimate application activity t
 
 ---
 
-## 🔐 Mitigation
+## Mitigation
 
 Organizations and individual users should implement the following security measures:
 
@@ -254,7 +266,7 @@ Organizations and individual users should implement the following security measu
 
 ---
 
-## 👨‍💻 Researcher
+## Researcher
 
 <div align="center">
 
@@ -281,7 +293,7 @@ This project documents independent vulnerability validation, security impact ass
 
 ---
 
-## 📢 Responsible Disclosure
+## Responsible Disclosure
 
 This repository documents independent research into a previously disclosed application security weakness.
 
@@ -293,7 +305,7 @@ Third-party source code remains subject to its original attribution and licensin
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This project is intended strictly for:
 
@@ -322,3 +334,7 @@ Users are responsible for ensuring that their activities comply with applicable 
 ⭐ Star this repository if you find the research useful.
 
 </div>
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
