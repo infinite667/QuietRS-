@@ -1,4 +1,4 @@
-# QuietRS-
+<h1 align="center">QuietRS-</h1>
 
 <div align="center">
 
