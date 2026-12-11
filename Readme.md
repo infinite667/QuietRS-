@@ -1,5 +1,7 @@
 # ⚡ QuietRS-
 
+> Research documentation on a reported Notepad++ configuration-handling issue and the project's current validation status.
+
 <div align="center">
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
