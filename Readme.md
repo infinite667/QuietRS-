@@ -20,35 +20,24 @@
 - [Affected Versions](#affected-versions)
 - [Prerequisites](#prerequisites)
 - [Proof of Concept](#proof-of-concept)
-  - [Research Scope](#research-scope)
-  - [Extended Impact Research](#extended-impact-research)
 - [Security Impact](#security-impact)
-  - [CIA Triad](#cia-triad)
 - [Attack Surface](#attack-surface)
 - [Limitations](#limitations)
 - [Detection and Monitoring](#detection-and-monitoring)
-  - [Potential Indicators](#potential-indicators)
-  - [Recommended Monitoring Sources](#recommended-monitoring-sources)
 - [Mitigation](#mitigation)
-  - [Official Resources](#official-resources)
-- [Researcher](#researcher)
-  - [Murat Mehmeti](#murat-mehmeti)
-  - [Research Interests](#research-interests)
 - [Responsible Disclosure](#responsible-disclosure)
 - [Disclaimer](#disclaimer)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 > Research documentation on a reported Notepad++ configuration-handling issue and the project's current validation status.
 
-
-
-
 **Developed and researched by Murat Mehmeti — infinite667**
 
 </div>
-
 
 ## Overview
 
@@ -266,33 +255,6 @@ Organizations and individual users should implement the following security measu
 
 ---
 
-## Researcher
-
-<div align="center">
-
-### Murat Mehmeti
-
-**Cybersecurity Research | Penetration Testing | IT Security**
-
-[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
-
-</div>
-
-This project documents independent vulnerability validation, security impact assessment and defensive security research conducted by Murat Mehmeti.
-
-### Research Interests
-
-- Vulnerability Research
-- Penetration Testing
-- Application Security
-- Endpoint Security
-- Windows Security
-- Threat Analysis
-- Security Engineering
-- Defensive Security
-
----
-
 ## Responsible Disclosure
 
 This repository documents independent research into a previously disclosed application security weakness.
@@ -321,20 +283,31 @@ The researcher does not authorize or encourage malicious use of this research.
 
 Users are responsible for ensuring that their activities comply with applicable laws and regulations.
 
----
+## Researcher
 
 <div align="center">
 
-**QuietRS- — Security Research Project**
+### Murat Mehmeti
 
-**Murat Mehmeti | infinite667**
-
-[![GitHub](https://img.shields.io/badge/Follow-infinite667-black?style=flat-square&logo=github)](https://github.com/infinite667)
-
-⭐ Star this repository if you find the research useful.
+**Cybersecurity Research | Penetration Testing | IT Security**
 
 </div>
 
-## Maintainer
+This project documents independent vulnerability validation, security impact assessment and defensive security research conducted by Murat Mehmeti.
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+### Research Interests
+
+- Vulnerability Research
+- Penetration Testing
+- Application Security
+- Endpoint Security
+- Windows Security
+- Threat Analysis
+- Security Engineering
+- Defensive Security
+
+---
+
+**QuietRS- — Security Research Project**
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
